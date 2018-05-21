@@ -53,6 +53,6 @@ A técnica do questionário será adotada para o levantamento de requisitos de m
 
 * [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)
 
-* [Questionário](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Questionario
+* [Questionário](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Questionario)
 
 # 4. Requisitos Elicitados
