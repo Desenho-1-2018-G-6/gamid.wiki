@@ -1,1 +1,5 @@
-Gamid
+# Gamid
+
+## Diagrama de Classes
+
+* [Diagrama de Classes](https://github.com/Desenho-1-2018-G-6/gamid/wiki/diagrama-de-classes)
