@@ -8,9 +8,7 @@
 
 >[1. Descrição](#1-descrição)
 
->[2. Papéis e Histórias de Usuário](#2-papéis-e-histórias-de-usuário)
-
->[3. Resultados](#3-resultados)
+>[2. Documentos Necessários para a Sprint](#2-documentos-necessários-para-a-sprint)
 
 
 # 1. Descrição
