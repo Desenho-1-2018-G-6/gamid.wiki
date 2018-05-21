@@ -20,13 +20,13 @@ Em um segundo momento, utilizamos o _brainstorm_ logo após a finalização da t
 
 # 2. Resultados Brainstorming
 
-* Usuário
+* **Usuário**
 
 1. Deve ser capaz de criar um canvas com suas respectivas dimensões e atributos
 2. Deve ser capaz de criar objetos com base no BaseObject
 3. Deve ser capaz de criar controles para a interação com cada objeto
 4. Deve ser capaz de criar físicas para interagir com o objeto e com o canvas 
 
-* Sistema
+* **Sistema**
 
 1. Deve ser capaz de simular o tempo da aplicação.
