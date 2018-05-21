@@ -1,6 +1,6 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-| 03/04/2018 | 1.0 | Inicializa o documento explicando todos os pontos necessários | Guilherme Lacerda|
+| 20/05/2018 | 1.0 | Inicializa o documento explicando todos os pontos necessários | Guilherme Lacerda|
 
 # Sumário
 
