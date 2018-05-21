@@ -35,14 +35,14 @@ Todos os membros se dedicarão para a elaboração dos documentos citados abaixo
 
 ## Arquitetura
 
-* [Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/gamid/Diagrama-de-Classes)
+* [Diagrama de Classe](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Diagrama-de-Classes)
 
 ## Gerenciamento de Requisitos
 
 ### Elicitação de Requisitos
 
-* [Plano de Elicitação de Requisitos](https://github.com/Desenho-1-2018-G-6/gamid/Elicitacao-de-Requisitos)
-  * [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/Elicitacao-de-Requisitos-Brainstorm)
+* [Plano de Elicitação de Requisitos](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Elicitacao-de-Requisitos)
+  * [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Elicitacao-de-Requisitos-Brainstorm)
 
 * Técnica de Priorização de Requisitos
-  * [MoSCoW](https://github.com/Desenho-1-2018-G-6/gamid/Priorizacao-de-Requisitos-MoSCoW)
+  * [MoSCoW](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Priorizacao-de-Requisitos-MoSCoW)
