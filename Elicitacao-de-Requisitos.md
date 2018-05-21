@@ -49,9 +49,9 @@ A técnica do questionário será adotada para o levantamento de requisitos de m
 
 # 3. Técnicas de Elicitação
 
-* [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Elicitacao-de-Requisitos-Brainstorm)
+* [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm)
 
-* [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Elicitacao-de-Requisitos-Observacao-Participativa)
+* [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
 
 * [Questionário](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Questionario)
 
