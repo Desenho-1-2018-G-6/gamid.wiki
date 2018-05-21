@@ -56,3 +56,14 @@ A técnica do questionário será adotada para o levantamento de requisitos de m
 * [Questionário](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Questionario)
 
 # 4. Requisitos Elicitados
+
+* Usuário
+
+1. Deve ser capaz de criar um canvas com suas respectivas dimensões e atributos
+2. Deve ser capaz de criar objetos com base no BaseObject
+3. Deve ser capaz de criar controles para a interação com cada objeto
+4. Deve ser capaz de criar físicas para interagir com o objeto e com o canvas 
+
+* Sistema
+
+1. Deve ser capaz de simular o tempo da aplicação.
