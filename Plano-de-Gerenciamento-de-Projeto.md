@@ -2,7 +2,7 @@
 
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-| | 1.0 | | |
+| 24/05/2018 | 1.0 | Cria a primeira versão do documento. | Guilherme Augusto |
 
 ***
 
@@ -24,7 +24,7 @@
 
 # 1. Introdução
 
-Este plano de gerenciamento de projeto documenta as etapas do ciclo de vida do projeto, ou seja, onde é descrito a metodologia de desenvolvimento, o gerenciamento da equipe segundo as metodologias detalhando os papéis e a forma de trabalho com os requisitos e lista os planos de gerenciamento bem como os motivo de se fazer cada um deles. Relacionado ao projeto, será abordado também um pouco a respeito da questão da opção pela criação de um _Framework_ para facilitar o desenvolvimento de jogos em _javascript_.
+Este plano de gerenciamento de projeto documenta as etapas do ciclo de vida do projeto, ou seja, onde é descrito a metodologia de desenvolvimento, o gerenciamento da equipe segundo as metodologias detalhando os papéis e a forma de trabalho com os requisitos e lista os planos de gerenciamento bem como os motivo de se fazer cada um deles. Relacionado ao projeto, será abordado também um pouco a respeito da questão da opção pela criação de um _Framework_ para facilitar o desenvolvimento de jogos.
 
 # 2. Metodologia da Equipe
 
