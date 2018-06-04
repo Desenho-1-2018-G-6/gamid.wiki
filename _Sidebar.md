@@ -1,10 +1,18 @@
 # Gamid
 
+## Gerenciamento de Projeto
+
+* [Plano de Gerenciamento de Projeto](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Plano-de-Gerenciamento-de-Projeto)
+
+## Pré-Rastreabilidade
+
+* [5W2H](https://github.com/Desenho-1-2018-G-6/gamid/wiki/5W2H)
+
 ## Elicitação de Requisitos
 
 * [Plano de Elicitação de Requisitos](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Elicitacao-de-Requisitos)
 
-## Diagrama de Classes
+## Arquitetura e Desenho 
 
 * [Diagrama de Classes](https://github.com/Desenho-1-2018-G-6/gamid/wiki/diagrama-de-classes)
 
