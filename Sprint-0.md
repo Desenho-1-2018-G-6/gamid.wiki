@@ -60,7 +60,7 @@ Todos os membros se dedicarão para a elaboração dos documentos citados abaixo
 * Técnica de Priorização de Requisitos
   * [MoSCoW](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Priorizacao-de-Requisitos-MoSCoW)
 
-# Retrospectiva
+# 2. Retrospectiva
 
 # Documentos Necessários para a Sprint
 
