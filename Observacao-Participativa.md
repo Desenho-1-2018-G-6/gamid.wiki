@@ -9,7 +9,7 @@
 
 >[2. Resultados da Observação Participativa](#2-resultados-da-observação-participativa)
 >* [2.1 O sistema deve fornecer um time base para o funcionamento normal das outras features](#21-o-sistema-deve-fornecer-um-time-base-para-o-funcionamento-normal-das-outras-features)
->* [2.2 O sistema deverá fornecer uma classe que desenhará todos os objetos que necessitarão ser renderizados](#22-o-sistema-deverá-fornercer-uma-classe-que-desenhará-todos-os-objetos-que-necessitarão-ser-renderizados)
+>* [2.2 O sistema deverá fornecer uma classe que desenhará todos os objetos que necessitarão ser renderizados](#22-o-sistema-deverá-fornecer-uma-classe-que-desenhará-todos-os-objetos-que-necessitarão-ser-renderizados)
 >* [2.3 O usuário deve ser capaz de configurar um canvas](#23-o-usuário-deve-ser-capaz-de-configurar-um-canvas)
 >* [2.4 O usuário deve ser capaz de criar e configurar diferentes BaseObjects](#24-o-usuário-deve-ser-capaz-de-criar-e-configurar-diferentes-baseobjects)
 >* [2.5 O sistema deve fornecer ao usuário uma física já implementada](#25-o-sistema-deve-fornecer-ao-usuário-uma-física-já-implementada)
@@ -70,6 +70,7 @@ A partir da classe "graphics" o usuário será capaz de criar um canvas que nada
 
 ![screenshot from 2018-06-08 16-14-34](https://user-images.githubusercontent.com/26297247/41176516-14883e0c-6b37-11e8-9ba0-72cbb7ec379b.png)
 
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
 
 ## 2.4 O usuário deve ser capaz de criar e configurar diferentes BaseObjects
 
