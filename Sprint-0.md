@@ -4,6 +4,7 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 20/05/2018 | 1.0 | Estruturando documeto e documentando | Guilherme Lacerda |
 | 04/06/2018 | 1.1 | Alterando estrutura e adicionando fechamento da sprint | Guilherme Lacerda |
+| 08/06/2018 | 1.2 | Acrescenta parte do código que foi feita na sprint| Guilherme Lacerda |
 
 # Sumário
 

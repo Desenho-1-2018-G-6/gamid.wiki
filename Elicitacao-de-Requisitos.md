@@ -1,6 +1,7 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 20/05/2018 | 1.0 | Inicializa o documento com a estrutura básica e documenta | Guilherme Lacerda|
+| 08/06/2018 | 1.1 | Tira a necessidade do questionário e incrementa estrutura do documento | Guilherme Lacerda|
 
 
 # Sumário
@@ -39,7 +40,6 @@ As técnicas escolhidas para auxiliar na elicitação foram:
 
 * Brainstorm;
 * Observação Participativa;
-* Questionário.
 
 A utilização do Brainstorm nos auxiliará na identificação de requisitos e na tomada de algumas decisões importantes relacionadas ao projeto. Utilizando de reuniões semanais com a presença de todo o grupo.
 
@@ -62,8 +62,14 @@ A técnica do questionário será adotada para o levantamento de requisitos de m
 1. Deve ser capaz de criar um canvas com suas respectivas dimensões e atributos
 2. Deve ser capaz de criar objetos com base no BaseObject
 3. Deve ser capaz de criar controles para a interação com cada objeto
-4. Deve ser capaz de criar físicas para interagir com o objeto e com o canvas 
+4. Deve ser capaz de criar físicas para interagir com o objeto e com o canvas
 
 * Sistema
 
 1. Deve ser capaz de simular o tempo da aplicação.
+
+# 5. Referências
+
+>[Boas práticas para a elicitação de requisitos](https://www.ibm.com/developerworks/community/blogs/tlcbr/entry/boas_praticas_para_a_elicitacao_de_requisitos?lang=en)
+
+>[Elicitação de Requisitos](http://www.facom.ufu.br/~bacala/ES/04%20-%20Elicita%C3%A7%C3%A3o%20de%20Requisitos.pdf)

@@ -2,7 +2,7 @@
 
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-| 01/06/2018 | 1.0 | Estruturando documeto e documentando | Guilherme Lacerda |
+| 04/06/2018 | 1.0 | Estruturando documeto e documentando | Guilherme Lacerda |
 
 # Sumário
 
@@ -18,8 +18,8 @@
 **Número da _Sprint_**: 1
 
 **Duração**: 1 semanas
-**Início**: 01/06
-**Fim**: 08/06
+**Início**: 04/06
+**Fim**: 11/06
 
 # 2. Papéis e Histórias de Usuário
 

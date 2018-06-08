@@ -1,4 +1,4 @@
-# Gamid
+![gamid](https://user-images.githubusercontent.com/26297247/41174141-a29a0188-6b2f-11e8-8c60-80999c637b97.jpeg)
 
 ## Gerenciamento de Projeto
 
@@ -11,6 +11,12 @@
 ## Elicitação de Requisitos
 
 * [Plano de Elicitação de Requisitos](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Elicitacao-de-Requisitos)
+    * [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm)
+    * [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
+
+
+* Priorização de Requisitos
+    * [MoSCoW](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Moscow)
 
 ## Arquitetura e Desenho
 
