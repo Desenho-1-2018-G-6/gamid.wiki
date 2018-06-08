@@ -1,12 +1,21 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 02/06/2018 | 1.0 | Inicializa o documento explicando todos os pontos necessários | Guilherme Lacerda e Guilherme Augusto |
+| 08/06/2018 | 1.1 | Adiciona sumário corretamente | Guilherme Lacerda e Guilherme Augusto |
 
 # Sumário
 
 >[1. Introdução](#1-introdução)
 
 >[2. Resultados da Observação Participativa](#2-resultados-da-observação-participativa)
+>* [2.1 O sistema deve fornecer um time base para o funcionamento normal das outras features](#21-o-sistema-deve-fornecer-um-time-base-para-o-funcionamento-normal-das-outras-features)
+>* [2.2 O sistema deverá fornecer uma classe que desenhará todos os objetos que necessitarão ser renderizados](#22-o-sistema-deverá-fornercer-uma-classe-que-desenhará-todos-os-objetos-que-necessitarão-ser-renderizados)
+>* [2.3 O usuário deve ser capaz de configurar um canvas](#23-o-usuário-deve-ser-capaz-de-configurar-um-canvas)
+>* [2.4 O usuário deve ser capaz de criar e configurar diferentes BaseObjects](#24-o-usuário-deve-ser-capaz-de-criar-e-configurar-diferentes-baseobjects)
+>* [2.5 O sistema deve fornecer ao usuário uma física já implementada](#25-o-sistema-deve-fornecer-ao-usuário-uma-física-já-implementada)
+>* [2.6 O usuário deve ser capaz de criar e configurar diferentes Controladores](#26-o-usuário-deve-ser-capaz-de-criar-e-configurar-diferentes-controladores)
+>* [2.7 O sistema deve fornecer uma classe de acesso às outras classes](#27-o-sistema-deve-fornecer-uma-classe-de-acesso-às-outras-classes)
+
 
 # 1. Introdução
 
@@ -36,6 +45,7 @@ A funcionalidade de _time_ nos fornece a taxa de atualização de quadros por se
 
 ![screenshot from 2018-06-08 16-05-24](https://user-images.githubusercontent.com/26297247/41176174-daf91f04-6b35-11e8-8926-4ef2eabb86f6.png)
 
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
 
 ## 2.2 O sistema deverá fornecer uma classe que desenhará todos os objetos que necessitarão ser renderizados
 
@@ -48,6 +58,8 @@ Em segundo lugar, escolhemos desenvolver a base para os objetos.
 ![screenshot from 2018-06-08 16-09-06](https://user-images.githubusercontent.com/26297247/41176408-9ff250aa-6b36-11e8-8018-ccd359def868.png)
 
 ![screenshot from 2018-06-08 16-09-44](https://user-images.githubusercontent.com/26297247/41176413-a54a25a0-6b36-11e8-88ab-6580cc7057a5.png)
+
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
 
 
 ## 2.3 O usuário deve ser capaz de configurar um canvas
@@ -65,6 +77,7 @@ Além da criação do Canvas, o usuário poderá implementar diferentes tipos de
 
 ![screenshot from 2018-06-08 16-17-49](https://user-images.githubusercontent.com/26297247/41176626-877d3aac-6b37-11e8-8531-a3e1eb7282ba.png)
 
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
 
 ## 2.5 O sistema deve fornecer ao usuário uma física já implementada
 
@@ -72,6 +85,8 @@ A física será fornecida para ser usada pelo usuário. Ela será implementada p
 Ela fornecerá física de colisão, de gravidade, dentre outras.
 
 ![screenshot from 2018-06-08 16-20-11](https://user-images.githubusercontent.com/26297247/41176778-20073412-6b38-11e8-8921-31c0714c7602.png)
+
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
 
 
 ## 2.6 O usuário deve ser capaz de criar e configurar diferentes Controladores
@@ -84,9 +99,12 @@ Usaremos de algumas ações básicas que são voltadas para a idéia do nosso _f
 
 ![screenshot from 2018-06-08 16-35-42](https://user-images.githubusercontent.com/26297247/41177336-06456ff6-6b3a-11e8-94c9-839abed49106.png)
 
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
 
 ## 2.7 O sistema deve fornecer uma classe de acesso às outras classes
 
 Para o usuário utilizar das outras funcionalidades do _framework_ ele poderá usar uma classe de acesso. Como podemos ver na imagem que se utiliza da "love.function". O primeiro argumento "love" é uma classe de fachada utilizada para acessar as outras funcionalidades.
 
 ![screenshot from 2018-06-08 16-39-12](https://user-images.githubusercontent.com/26297247/41177447-8683acdc-6b3a-11e8-9c7a-edc71e2bb2e6.png)
+
+[Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
