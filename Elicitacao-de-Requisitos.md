@@ -45,15 +45,11 @@ A utilização do Brainstorm nos auxiliará na identificação de requisitos e n
 
 A técnica da observação participativa serve como base para a identificação do máximo de requisitos possíveis que serão descobertos utilizando da análise de _softwares_ "concorrentes" ou similares. Tendo como base que todos os integrantes dos grupos terão que trabalhar separadamente, identificando e priorizando os requisitos encontrados.
 
-A técnica do questionário será adotada para o levantamento de requisitos de mais alto nível. Assim, serão aplicadas com o público alvo. Os quais, com certeza, nos trará requisitos na visão de um desenvolvedor/usuário comum.
-
 # 3. Técnicas de Elicitação
 
 * [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm)
 
 * [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
-
-* [Questionário](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Questionario)
 
 # 4. Requisitos Elicitados
 
