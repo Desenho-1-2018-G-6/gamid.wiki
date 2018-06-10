@@ -57,16 +57,16 @@ A técnica do questionário será adotada para o levantamento de requisitos de m
 
 # 4. Requisitos Elicitados
 
-* Usuário
-
-1. Deve ser capaz de criar um canvas com suas respectivas dimensões e atributos
-2. Deve ser capaz de criar objetos com base no BaseObject
-3. Deve ser capaz de criar controles para a interação com cada objeto
-4. Deve ser capaz de criar físicas para interagir com o objeto e com o canvas
-
-* Sistema
-
-1. Deve ser capaz de simular o tempo da aplicação.
+| Número | Requisito | Técnica |
+|:------:|:---------:|:-------:|
+| 1 | O usuário deve ser capaz de criar um canvas com suas respectivas dimensões e atributos. | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) |
+| 2 | O usuário deve ser capaz de criar objetos com base no BaseObject | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) |
+| 3 | O usuário deve ser capaz de criar controles para a interação com cada objetos | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
+| 4 | O usuário deve ser capaz de criar e editar físicas para interagir com o objeto e com o canvas | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)  & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
+| 5 | O Sistema deve ser capaz de simular o tempo da aplicação |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)  & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
+| 6 | O sistema deve fornecer uma classe de acesso às outras classes | [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
+| 7 | O sistema deve fornecer ao usuário uma física já implementada | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)  & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
+| 8 | O sistema deverá fornecer uma classe que desenhará todos os objetos que necessitarão ser renderizados | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)  & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
 
 # 5. Referências
 
