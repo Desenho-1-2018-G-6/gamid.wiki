@@ -40,6 +40,7 @@ As técnicas escolhidas para auxiliar na elicitação foram:
 
 * Brainstorm;
 * Observação Participativa;
+* Questionário;
 
 A utilização do Brainstorm nos auxiliará na identificação de requisitos e na tomada de algumas decisões importantes relacionadas ao projeto. Utilizando de reuniões semanais com a presença de todo o grupo.
 
