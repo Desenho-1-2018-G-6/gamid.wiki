@@ -2,6 +2,7 @@
 |    Data    | Versão | Modificação | Autor |
 |:----------:|:------:|:--:|:---------------:|
 | 19/05/2018 | 1.0 | Inicializa o documento com a estrutura básica e completa | Ateldy, Lucas Malta, Lucas Martins, Guilherme Augusto, Guilherme Lacerda |
+| 19/05/2018 | 2.0 | Segunda versão do diagrama | Ateldy, Lucas Malta, Lucas Martins, Guilherme Augusto, Guilherme Lacerda, Thalisson Melo |
 
 # Sumário
 
@@ -36,3 +37,7 @@
 ## Versão 1
 
 ![diagrama-de-classes](https://user-images.githubusercontent.com/26297247/40286494-a8cfecf4-5c7d-11e8-981f-8f06c8ed4f43.png)
+
+## Versão 2
+
+![diagrama-de-classes-2](https://i.imgur.com/AkIhZta.jpg)
