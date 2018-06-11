@@ -1,8 +1,8 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-| 20/05/2018 | 1.0 | Inicializa o documento com a estrutura básica e documenta | Guilherme Lacerda|
-| 08/06/2018 | 1.1 | Tira a necessidade do questionário e incrementa estrutura do documento | Guilherme Lacerda|
-
+| 20/05/2018 | 1.0 | Inicializa o documento com a estrutura básica e documenta | Guilherme Lacerda |
+| 08/06/2018 | 1.1 | Tira a necessidade do questionário e incrementa estrutura do documento | Guilherme Lacerda |
+| 11/06/2018 | 1.2 | Incrementa o uso da introspecção na elicitação dos requisitos | Guilherme Augusto |
 
 # Sumário
 
@@ -24,13 +24,16 @@ Não tratando simplesmente da prática de levantamento de requisitos, alguns pro
 
 Algumas técnicas podem ser aplicadas para a elicitação dos requisitos e para buscar o máximo de informações possíveis para o conhecimento do objeto em estudo. Temos como exemplo:
 
+* _Brainstorm_;
+* _Storytelling_;
+* Prototipação;
 * Entrevistas;
 * Questionários;
-* _Brainstorm_;
-* Cenários;
-* Observações e análises sociais (etnografia);
-* Reuso de requisitos;
-* Prototipação.
+* Observação;
+* Introspecção;
+* Análise de Protocolo;
+* Análise de Discurso;
+* Etnografia.
 
 # 2. Plano de Elicitação
 
@@ -40,16 +43,21 @@ As técnicas escolhidas para auxiliar na elicitação foram:
 
 * Brainstorm;
 * Observação Participativa;
+* Introspecção;
 
 A utilização do Brainstorm nos auxiliará na identificação de requisitos e na tomada de algumas decisões importantes relacionadas ao projeto. Utilizando de reuniões semanais com a presença de todo o grupo.
 
 A técnica da observação participativa serve como base para a identificação do máximo de requisitos possíveis que serão descobertos utilizando da análise de _softwares_ "concorrentes" ou similares. Tendo como base que todos os integrantes dos grupos terão que trabalhar separadamente, identificando e priorizando os requisitos encontrados.
+
+Por fim, a técnica de introspeção é utilizada em momentos onde o grupo discute o funcionamento ideal do _framework_, com a finalidade de formar um produto ideal para o tipo de cliente ao qual é destinado, obtendo algumas discussões decisivas na análise do conhecimento dos integrantes que já tiveram algum tipo de contato com desenvolvimento de jogos.
 
 # 3. Técnicas de Elicitação
 
 * [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm)
 
 * [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
+
+* [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
 
 # 4. Requisitos Elicitados
 
@@ -62,7 +70,8 @@ A técnica da observação participativa serve como base para a identificação 
 | 5 | O Sistema deve ser capaz de simular o tempo da aplicação |[Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)  & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
 | 6 | O sistema deve fornecer uma classe de acesso às outras classes | [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
 | 7 | O sistema deve fornecer ao usuário uma física já implementada | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)  & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
-| 8 | O sistema deverá fornecer uma classe que desenhará todos os objetos que necessitarão ser renderizados | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)  & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
+| 8 | O sistema deverá fornecer uma classe que desenhará todos os objetos que necessitarão ser renderizados | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) |
+| 9 | O sistema deverá fornecer a capacidade de alteração de controles | [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)|
 
 # 5. Referências
 
