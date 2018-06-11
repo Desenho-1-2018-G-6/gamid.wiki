@@ -10,7 +10,7 @@
 
 # MoSCoW
 
-# 1. introdução
+# 1. Introdução
 
 &emsp;&emsp; Com o foco na entrega de valor do projeto de forma mais rápida e contínua criou-se a necessidade da priorização da demanda, da entrega e das atividades.
 
