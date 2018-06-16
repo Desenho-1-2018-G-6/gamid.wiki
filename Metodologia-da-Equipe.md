@@ -112,22 +112,26 @@ As reuniões presenciais da equipe serão sempre no horário do almoço de segun
 
 # 5. Planos de Gerenciamento
 
-## 5.3. Plano de Gerenciamento da Qualidade
+## 5.1. Plano de Gerenciamento da Qualidade
 
 Define métricas e métodos de aferição da qualidade dos entregáveis dentro do projeto, bem como níveis mínimos de aceitabilidade dos indicadores, além de definir um plano de correção e ajuste para qualquer entregável que falhe em se adequar aos padrões definidos.
 
-## 5.5. Plano de Gerenciamento do Projeto
+## 5.2. Plano de Elicitação de Requisitos
+
+Estabelecer o processo e as diretrizes, bem como as variáveis para avaliação e validação dos requisitos de software, além de sua rastreabilidade
+
+## 5.3. Plano de Gerenciamento do Projeto
 
 Ferramenta que explicita a metodologia de gerenciamento utilizada durante o desenvolvimento e entrega do produto final, bem como todos os planos e documentos de apoio, insumos técnicos e papéis desempenhados.
 
-## 5.8. Plano de Gerenciamento de Recursos Humanos
+## 5.4. Plano de Gerenciamento de Recursos Humanos
 
 Determina um panorama da equipe que trabalhará sob o projeto.
 
-## 5.9. Plano de Gerenciamento dos Riscos
+## 5.5. Plano de Gerenciamento dos Riscos
 
 Define o procedimento que deve ser adotado para gestão, prevenção e mitigação dos riscos.
 
-## 5.11. Plano de Gerenciamento de Comunicação
+## 5.6. Plano de Gerenciamento de Comunicação
 
 Define como a comunicação do grupo irá ocorrer. Define ferramentas e finalidade de cada uma.
