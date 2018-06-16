@@ -21,7 +21,7 @@
     * [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
 
 
-* Priorização de Requisitos
+* [Priorização de Requisitos](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Priorizacao-de-Requisitos)
     * [MoSCoW](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Moscow)
     * [First Things First](https://github.com/Desenho-1-2018-G-6/gamid/wiki/First-Things-First)
 
