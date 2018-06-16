@@ -31,3 +31,7 @@
 * [Sprint 1](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-1)
     * [Planning](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-1#1-planning)
     * [Retrospectiva](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-1#2-retrospectiva)
+
+* [Sprint 2](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2)
+    * [Planning](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2#1-planning)
+    * [Retrospectiva](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2#2-retrospectiva)
