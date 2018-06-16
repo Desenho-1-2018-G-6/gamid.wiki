@@ -32,9 +32,18 @@
 |:------:|:---------:|:-------:|
 | 1 | O usuário deve ser capaz de criar um canvas com suas respectivas dimensões e atributos. |_Must Have_|
 | 2 | O usuário deve ser capaz de criar objetos com base no BaseObject |_Must Have_|
-| 3 | O usuário deve ser capaz de criar controles para a interação com cada objetos |_Must Have_|
-| 4 | O usuário deve ser capaz de criar e editar físicas para interagir com o objeto e com o canvas |_Should Have_|
+| 3 | O usuário deve ser capaz de criar controles para a interação com cada objeto |_Must Have_|
+| 4 | O usuário deve ser capaz de criar físicas para interagir com o objeto e com o canvas |_Should Have_|
 | 5 | O Sistema deve ser capaz de simular o tempo da aplicação |_Must Have_|
 | 6 | O sistema deve fornecer uma classe de acesso às outras classes |_Should Have_|
 | 7 | O sistema deve fornecer ao usuário uma física já implementada | _Must Have_ |
 | 8 | O sistema deverá fornecer uma classe que desenhará todos os objetos que necessitarão ser renderizados | _Must Have_ |
+| 9 | O sistema deverá fornecer a capacidade do usuário executar um arquivo de áudio | _Should Have_ |
+| 10 | O sistema deverá fornecer a capacidade de pausar o áudio executado | _Should Have_ |
+| 11 | O sistema deverá fornecer a capacidade de realizar o loop em determinado áudio | _Could Have_ |
+| 12 | O sistema deve fornecer a capacidade de parar a música que está sendo executada | _Should Have_ |
+| 13 | O sistema deve fornecer colisão para objetos default | _Must Have_ |
+| 14 | O sistema deve fornecer a possibilidade de colisão para a borda do Canvas | _Could Have_ |
+| 15 | O sistema deve fornecer a possibilidade de aplicar gravidade a um objeto | _Should Have_ |
+| 16 | O sistema deve fornecer a possibilidade de alteração de um controle existente | _Should Have_ |
+| 17 | O sistema deve fornecer capacidades incrementais para os objetos criados | _Must Have_ |
