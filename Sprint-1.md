@@ -36,6 +36,12 @@
 Com um conhecimento não muito nivelado entre os membros da equipe, decidimos por fazer um super _pairing_ para a resolução dos problemas e das _issues_ levantadas.
 
 * Criação dos keyboards
+* Consertar a implementação do decorator do baseObject
 
 
 # 2. Retrospectiva
+
+Com um conhecimento não muito nivelado entre os membros da equipe, decidimos por fazer um super _pairing_ para a resolução dos problemas e das _issues_ levantadas.
+
+* Criação dos keyboards - **Finalizado**
+* Consertar a implementação do decorator do baseObject - **Finalizado**
