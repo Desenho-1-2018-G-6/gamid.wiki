@@ -1,6 +1,7 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 11/06/2018 | 1.0 | Inicializa o documento explicando todos os pontos necessários | Guilherme Augusto |
+| 16/06/2018 | 1.1 | Atualiza o documento com os novos requisitos elicitados | Guilherme Augusto |
 
 # Sumário
 
@@ -11,11 +12,11 @@
 
 # 1. Introdução
 
-A introspecção tem por finalidade entender quais propriedades o sistema deve possuir para que seja um sucesso. Esta demanda que o Engenheiro de Requisitos imagina o que ele gostaria, se ele tivesse que desempenhar, no nosso caso, a tarefa de criar um jogo em _Javascript_, de modo que, utilizando o _framework_ criado pelo grupo, facilite no desenvolvimento da aplicação.
+&emsp;&emsp; A introspecção tem por finalidade entender quais propriedades o sistema deve possuir para que seja um sucesso. Esta demanda que o Engenheiro de Requisitos imagina o que ele gostaria, se ele tivesse que desempenhar, no nosso caso, a tarefa de criar um jogo em _Javascript_, de modo que, utilizando o _framework_ criado pelo grupo, facilite no desenvolvimento da aplicação.
 
-Esta é uma técnica muito útil de ser utilizada, porém, ela é efetiva quando existe algum conhecimento devido sobre o assunto, no contexto da necessidade do _framework_ na hora da criação, ou seja, que requisitos a mais é possível elicitar para facilitar na construção de um jogo em _Javascript_. Também é importante levar em conta a experiência dos integrantes com jogos digitais, facilitando-os a elicitarem requisitos a respeito de um melhor desenvolvimento de jogos e de algo que facilitaria bastante o usuário do _framework_.
+&emsp;&emsp; Esta é uma técnica muito útil de ser utilizada, porém, ela é efetiva quando existe algum conhecimento devido sobre o assunto, no contexto da necessidade do _framework_ na hora da criação, ou seja, que requisitos a mais é possível elicitar para facilitar na construção de um jogo em _Javascript_. Também é importante levar em conta a experiência dos integrantes com jogos digitais, facilitando-os a elicitarem requisitos a respeito de um melhor desenvolvimento de jogos e de algo que facilitaria bastante o usuário do _framework_.
 
-No contexto do projeto, toda vez que o grupo discutia em relação a elementos tratados anteriormente, tanto no aspecto de experiência de desenvolvimento quanto no de experiência de jogabilidade, percebemos elementos importantes que não visualizamos facilmente ao analisarmos nossa base abordada na observação participativa, e também elementos importantes que não enxergamos no _brainstorm_ para elicitar os requisitos essenciais.
+&emsp;&emsp; No contexto do projeto, toda vez que o grupo discutia em relação a elementos tratados anteriormente, tanto no aspecto de experiência de desenvolvimento quanto no de experiência de jogabilidade, percebemos elementos importantes que não visualizamos facilmente ao analisarmos nossa base abordada na observação participativa, e também elementos importantes que não enxergamos no _brainstorm_ para elicitar os requisitos essenciais.
 
 # 2. Resultados da Introspecção
 
@@ -45,19 +46,19 @@ O áudio é de extrema importancia para muitos jogos, principalmente se tais env
 
 ## 2.4 O sistema deverá fornecer a capacidade de realizar o loop em determinado áudio
 
-Muitas vezes, em jogos simples, existe a necessidade de realizar o loop de músicas para elas tocarem sempre durante determinado momento da _gameplay_, como durante uma fase no mário. Mas uma música não prevê quanto tempo demora para o jogador realizar até o fim da fase ou até o fim da cena do jogo. Logo, é necessário uma funcionalidade para permitir que o áudio seja rodado em looping.
+&emsp;&emsp; Muitas vezes, em jogos simples, existe a necessidade de realizar o loop de músicas para elas tocarem sempre durante determinado momento da _gameplay_, como durante uma fase no mário. Mas uma música não prevê quanto tempo demora para o jogador realizar até o fim da fase ou até o fim da cena do jogo. Logo, é necessário uma funcionalidade para permitir que o áudio seja rodado em looping.
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
 
 ## 2.5 O sistema deve fornecer a capacidade de parar a música que está sendo executada
 
-Caso exista a necessidade de pausar a música para começar outra, como um esquema de transição de músicas, é preciso um método que auxilie o usuário a realizar essa ação. Um exemplo disso, é quando, no Mário, o jogador acaba encostando em um monstro, perdendo a vida. Nesse momento, o jogo para a música principal, que roda como música de fundo do mapa, e inicia a música de game over. Logo, quando inicia novamente a música principal, ela volta ao início, não continuando na parte onde a música foi pausada.
+&emsp;&emsp; Caso exista a necessidade de pausar a música para começar outra, como um esquema de transição de músicas, é preciso um método que auxilie o usuário a realizar essa ação. Um exemplo disso, é quando, no Mário, o jogador acaba encostando em um monstro, perdendo a vida. Nesse momento, o jogo para a música principal, que roda como música de fundo do mapa, e inicia a música de game over. Logo, quando inicia novamente a música principal, ela volta ao início, não continuando na parte onde a música foi pausada.
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
 
 ## 2.6 O sistema deve fornecer colisão para objetos default
 
-Como em jogos do estilo Tetris ou Pong, a colisão é muito importante para os objetos não se chocarem. Um exemplo seria o Tetris, que trata colisão sem elasticidade, fazendo com que somente o objeto não atravesse o outro.
+&emsp;&emsp; Como em jogos do estilo Tetris ou Pong, a colisão é muito importante para os objetos não se chocarem. Um exemplo seria o Tetris, que trata colisão sem elasticidade, fazendo com que somente o objeto não atravesse o outro.
 
 ![Tetris exemplo](https://pt.wikipedia.org/wiki/Ficheiro:Emacs_Tetris_vector_based_detail.svg)
 
@@ -65,16 +66,22 @@ Como em jogos do estilo Tetris ou Pong, a colisão é muito importante para os o
 
 ## 2.7 O sistema deve fornecer a possibilidade de colisão para a borda do Canvas
 
+&emsp;&emsp; A partir da análise dos participantes de nosso grupo que tiveram alguma experiência com criação de jogos 2D, a necessidade de colisão com as bordas é de extrema importância para determinado tipo de jogo, pois, para jogos simples como _Snake_, por exemplo, é preciso que o personagem não ultrapasse a parte de baixo do mapa ou a parte de cima, logo, permitindo a colisão do personagem com esses elementos.
+
+![Snake game](https://tecdica.com.br/wp-content/uploads/2017/10/Jogo-da-cobrinha-Snake.jpg)
+
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
 
 ## 2.8 O sistema deve fornecer a possibilidade de aplicar gravidade a um objeto
 
+&emsp;&emsp; A gravidade é bem aplicável em jogos de plataforma para não permitir que o personagem fique sobrevoando no jogo entre outros exemplos. Como no jogo do Mário que, ao realizar o comando de pulo, ele atua com a forma do pulo do Mário relacionando com a gravidade definida pelo mapa, assim, o Mário vai para o alto e desce de acordo com a gravidade e com os fatores relacionados ao Mário.
+
+![Mario Pulando](https://cache.olhardigital.com.br/uploads/acervo_imagens/2016/07/20160708131015_660_420.jpg)
+
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
 
-## 2.9 O sistema deve fornecer a possibilidade de permitir a alteração de um controle existente
+## 2.9 O sistema deve fornecer capacidades incrementais à objetos criados
 
-[Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
-
-## 2.10 O sistema deve fornecer capacidades incrementais à objetos criados
+&emsp;&emsp; Um objeto criado deve possuir a possibilidade de receber várias capacidades, como a de ter física ou não ter (um fantasma, por exemplo), ou de ter controle ou não (caso ele seja um simples objeto de decoração que possa ser colidível). Em vista disso, foi elicitado este requisito com o incremento da aplicação do padrão de projeto chamado Decorator, que decora um objeto com várias características.
 
 [Voltar para o início](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
