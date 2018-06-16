@@ -22,6 +22,7 @@
 # 2. Priorização
 
 &emsp;&emsp; No contexto do projeto, com o auxílio da priorização realizada pelo [MoSCoW](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Moscow), foi aplicado esta técnica para nos auxiliar em como iríamos priorizar, mais especificadamente, o desenvolvimento do Framework a partir de um valor de prioridade determinado na tabela construída pelo grupo.
+
 &emsp;&emsp; Primeiramente, houve uma simples reunião de grupo onde definimos que os pesos relativos de cada tópico da tabela seriam dados em relação aos pesos base tratados na instrução de uso da técnica:
 
 | Tipo | Valor |
