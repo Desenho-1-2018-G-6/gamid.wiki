@@ -3,6 +3,11 @@
 ## Gerenciamento de Projeto
 
 * [Plano de Gerenciamento de Projeto](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Plano-de-Gerenciamento-de-Projeto)
+  * [Metodologia da Equipe](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Metodologia-da-Equipe)
+* [Documento Gerencia de Riscos](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Documento-de-Riscos)
+  * [Riscos do Projeto](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Riscos-do-Projeto)
+* [Plano de Gerenciamento de Recursos Humanos](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Gerenciamento-de-RH)
+* [Plano de Gerenciamento de Comunicação](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 
 ## Pré-Rastreabilidade
 
