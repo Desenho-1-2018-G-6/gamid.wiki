@@ -3,6 +3,7 @@
 ## Gerenciamento de Projeto
 
 * [Plano de Gerenciamento de Projeto](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Plano-de-Gerenciamento-de-Projeto)
+* [Documento Gerencia de Riscos](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Documento-de-Riscos)
 
 ## Pré-Rastreabilidade
 
