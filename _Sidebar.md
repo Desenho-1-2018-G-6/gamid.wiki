@@ -18,6 +18,7 @@
 
 * Priorização de Requisitos
     * [MoSCoW](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Moscow)
+    * [First Things First](https://github.com/Desenho-1-2018-G-6/gamid/wiki/First-Things-First)
 
 ## Arquitetura e Desenho
 
