@@ -13,6 +13,7 @@
 * [Plano de Elicitação de Requisitos](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Elicitacao-de-Requisitos)
     * [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm)
     * [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa)
+    * [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao)
 
 
 * Priorização de Requisitos
