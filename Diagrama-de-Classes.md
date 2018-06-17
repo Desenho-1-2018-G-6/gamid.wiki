@@ -38,6 +38,36 @@
 
 ![diagrama-de-classes](https://user-images.githubusercontent.com/26297247/40286494-a8cfecf4-5c7d-11e8-981f-8f06c8ed4f43.png)
 
+
+[Visualizar diagrama em detalhes](https://user-images.githubusercontent.com/26297247/40286494-a8cfecf4-5c7d-11e8-981f-8f06c8ed4f43.png)
+
+
+---
 ## Versão 2
 
 ![diagrama-de-classes-2](https://i.imgur.com/AkIhZta.jpg)
+
+
+[Visualizar diagrama em detalhes](https://i.imgur.com/AkIhZta.jpg)
+
+
+---
+## Versão 3
+
+![diagrama-de-classes-3](https://i.imgur.com/ZDCnXgL.jpg)
+
+
+
+[Visualizar diagrama em detalhes](https://i.imgur.com/ZDCnXgL.jpg)
+
+
+---
+## Versão 4
+
+![diagrama-de-classes-4](https://i.imgur.com/RmC7fet.jpg)
+
+
+
+[Visualizar diagrama em detalhes](https://i.imgur.com/RmC7fet.jpg)
+
+---
