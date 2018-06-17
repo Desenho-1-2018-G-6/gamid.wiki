@@ -29,7 +29,7 @@ Este docuemnto contém os riscos levantados no projeto.
 |RN03|Médio|Média|Baixa|Prevenir|Thalisson| Foi avisado a importância dessa disciplina e pedido que caso ocorra ausências que sejam avisadas com antecedência,será feito um acompanhamento dos membros durante o decorrer do projeto| A equipe deve planejar mudanças no planejamento daquela iteração caso ocorra ausências temporárias|
 |RN04|Muito Alto|Baixa|Muito Alta|Prevenir|Guilherme Lacerda|Verificar no código os padrẽs, os hotspots e frozenspots se necessário voltar ao diagrama de classes para melhor compreender a arquitetura do projeto|Em caso de não se estar aplicando os padrões tudo deve se parado para a aplicação dos mesmos já que este é prioridade máxima no projeto|
 |RN05|Médio|Baixa|Baixa|Mitigar|Guilherme Augusto|Verificar andamento do projeto, utilizar com sabedoria as reuniões semanais|Propor com cuidado as equipes de trabalho e incentivar uma comunicação mais rápida|
-|RN06|Alto|Muito baixa|Muito baixa|Aceitar|Ícaro Oliveira |Verificar ausências de possíveis membros e verificar com a professora|A equipe deve agir de forma rápida e trabalhar para minimizar os danos acelerando a rotação do conhecimento|
+|RN06|Alto|Muito baixa|Muito baixa|Aceitar| Thalisson Melo |Verificar ausências de possíveis membros e verificar com a professora|A equipe deve agir de forma rápida e trabalhar para minimizar os danos acelerando a rotação do conhecimento|
 
 ## 2. Riscos Positivos
 
