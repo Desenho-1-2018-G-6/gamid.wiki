@@ -1,6 +1,6 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
-| 21/03/2018 | 1.0 | Escrevendo plano de Gerência dos riscos | Thalisson Barreto de Melo Silva |
+| 16/06/2018 | 1.0 | Escrevendo plano de Gerência dos riscos | Thalisson Barreto de Melo Silva |
 
 
 # 1. Introdução
