@@ -64,10 +64,10 @@
 ---
 ## Versão 4
 
-![diagrama-de-classes-4](https://i.imgur.com/RmC7fet.jpg)
+![diagrama-de-classes-4](https://i.imgur.com/NeOJ9IW.jpg)
 
 
 
-[Visualizar diagrama em detalhes](https://i.imgur.com/RmC7fet.jpg)
+[Visualizar diagrama em detalhes](https://i.imgur.com/NeOJ9IW.jpg)
 
 ---
