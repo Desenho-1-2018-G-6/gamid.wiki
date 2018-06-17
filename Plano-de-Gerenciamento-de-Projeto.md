@@ -3,6 +3,7 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 24/05/2018 | 1.0 | Cria a primeira versão do documento. | Guilherme Augusto |
+| 17/06/2018 | 1.1 | Adapta melhor o documento a realidade do projeto | Guilherme Lacerda |
 
 ***
 
@@ -114,7 +115,7 @@ Estabelecer o processo e as diretrizes, bem como as variáveis para avaliação 
 
 Define métricas e métodos de aferição da qualidade dos entregáveis dentro do projeto, bem como níveis mínimos de aceitabilidade dos indicadores, além de definir um plano de correção e ajuste para qualquer entregável que falhe em se adequar aos padrões definidos.
 
-## 5.4. Requisitos Não-Funcionais
+## 5.4. Requisitos Não-Funcionais (NFR)
 
 São as características do sistema que definem como o produto será desenvolvido e entregue ao cliente ou usuário final. Inclui características como tecnologias, usabilidade, confiabilidade, segurança, desempenho e disponibilidade, entre outras.
 
@@ -122,11 +123,7 @@ São as características do sistema que definem como o produto será desenvolvid
 
 Ferramenta que explicita a metodologia de gerenciamento utilizada durante o desenvolvimento e entrega do produto final, bem como todos os planos e documentos de apoio, insumos técnicos e papéis desempenhados.
 
-## 5.6. Plano de Gerenciamento de Tempo/Escopo: Roadmap
-
-O gerenciamento do tempo possui os processos necessários para gerenciar o término no prazo do projeto. A partir do gerenciamento do escopo, o projeto pode ser controlado e validado. Para melhor organização do time, foi definido o Roadmap inicial do projeto, tendo assim um controle sob as metas de cada sprint.
-
-## 5.7. IStar
+## 5.6. IStar
 
 Framework para modelagem de requisitos para obter uma melhor compreensão sobre os relacionamentos da organização.
 
@@ -138,10 +135,6 @@ Determina um panorama da equipe que trabalhará sob o projeto.
 
 Define o procedimento que deve ser adotado para gestão, prevenção e mitigação dos riscos.
 
-## 5.10. Plano de Gerenciamento de Configuração de Software
-
-Estabelece as diretrizes de como a acontecerá a gerência de configuração de software.
-
-## 5.11. Plano de Gerenciamento de Comunicação
+## 5.10. Plano de Gerenciamento de Comunicação
 
 Define como a comunicação do grupo irá ocorrer. Define ferramentas e finalidade de cada uma.
