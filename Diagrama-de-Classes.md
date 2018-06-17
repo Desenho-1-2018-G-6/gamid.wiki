@@ -3,6 +3,9 @@
 |:----------:|:------:|:--:|:---------------:|
 | 19/05/2018 | 1.0 | Inicializa o documento com a estrutura básica e completa | Ateldy, Lucas Malta, Lucas Martins, Guilherme Augusto, Guilherme Lacerda |
 | 19/05/2018 | 2.0 | Segunda versão do diagrama | Ateldy, Lucas Malta, Lucas Martins, Guilherme Augusto, Guilherme Lacerda, Thalisson Melo |
+| 19/05/2018 | 2.0 | Segunda versão do diagrama | Ateldy, Lucas Malta, Lucas Martins, Guilherme Augusto, Guilherme Lacerda, Thalisson Melo |
+| 12/06/2018 | 3.0 | Terceira versão do diagrama | Lucas Martins, Thalisson Melo |
+| 16/06/2018 | 4.0 | Quarta versão do diagrama | Lucas Martins, Thalisson Melo |
 
 # Sumário
 
