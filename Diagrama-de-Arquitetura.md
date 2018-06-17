@@ -1,3 +1,6 @@
+|    Data    | Versão |                                         Modificação                                        |                Autor                |
+|:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
+| 17/06/2018 | 1.0 | Escrevendo documento de arquitetura | Thalisson Barreto de Melo Silva |
 
 # Diagrama de Arquitetura
 
