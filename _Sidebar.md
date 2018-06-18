@@ -30,6 +30,10 @@
 * [Diagrama de Classes](https://github.com/Desenho-1-2018-G-6/gamid/wiki/diagrama-de-classes)
 * [Documento de Arquitetura](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Diagrama-de-Arquitetura)
 
+## Matriz de Rastreabilidade
+
+* [Documento de Rastreabilidade](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Rastreabilidade) 
+
 ## Sprints
 
 * [Sprint 0](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-0)
