@@ -68,10 +68,10 @@ perfeita neste contexto.
 
 ### 4.2. Diagrama de Classes
 
-![diagrama-de-classes](https://i.imgur.com/NeOJ9IW.jpg)
+![diagrama-de-classes](https://i.imgur.com/979pTME.jpg)
 
 
-[Clique para ver o diagrama em detalhes](https://i.imgur.com/NeOJ9IW.jpg)
+[Clique para ver o diagrama em detalhes](https://i.imgur.com/979pTME.jpg)
 
 # 5. Detalhamento do _Framework_
 
