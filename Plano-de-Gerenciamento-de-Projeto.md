@@ -4,6 +4,7 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 24/05/2018 | 1.0 | Cria a primeira versão do documento. | Guilherme Augusto |
 | 17/06/2018 | 1.1 | Adapta melhor o documento a realidade do projeto | Guilherme Lacerda |
+| 18/06/2018 | 1.2 | Revisão | Ateldy Brasil |
 
 ***
 
@@ -45,8 +46,8 @@ Da metodologia **RUP**, foi decidido adicionar artefatos para serem produzidos e
 
 O ciclo de vida de um projeto consiste nas fases de seu desenvolvimento desde a sua iniciação até o seu fechamento. A figura a seguir mostra o fluxo adotado neste projeto:
 
-![Processo de desenvolvimento]()
-[Processo de desenvolvimento]()
+![Processo de desenvolvimento](https://i.imgur.com/STNWyXx.png)
+[Processo de desenvolvimento](https://i.imgur.com/STNWyXx.png)
 
 ## 3.1. Descrição das Atividades da Metodologia
 
