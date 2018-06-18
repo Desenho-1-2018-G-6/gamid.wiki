@@ -3,6 +3,8 @@
 |    Data    | Versão | Modificação  | Autor |
 |:----------:|:------:|:-----------------------------------------:|:-----------------------------------:|
 | 16/06/2018 | 1.0 | Cria a primeira versão do documento. | Guilherme Lacerda |
+| 17/06/2018 | 1.1 | Adiciona os requistos na matriz e sua rastreabilidade. | Guilherme Lacerda |
+
 
 ***
 
