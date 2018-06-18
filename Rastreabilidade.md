@@ -57,7 +57,12 @@ Uma matriz de rastreabilidade pode ser tão complexa quanto se queira. Muitas in
 
 # 3. Matriz de Rastreabilidade
 
-| ID | TÉCNICA DE ELICITAÇÃO | MoSCoW | First Thing First | Sprint | _Issue_| I* | NFR |
+A matriz de rastreabilidade sugerida tem o rastro desde o ínicio da elicitação, passando pela elicitação e priorização, até o final, a implementação. A qual está descrita via _Sprints_ realizadas e _issues_ associadas às atividades planejadas.
+
+A partir da matriz há a possibilidade de encontrar problemas no projeto. Em caso de conclusão antecipada de atividades que possuam baixa atividade, e até mesmo de atividades não concluídas. 
+
+
+| ID | TÉCNICA DE ELICITAÇÃO | MoSCoW | _FIRST THING FIRST | _SPRINT_ | _ISSUE_ | I* | NFR |
 |:---:|:----:|:----:|:-----:|:----:|:---:|:---:|:---:|
 | RQ1 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) |_Must Have_|5,07|[0](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-0)|[#8](https://github.com/Desenho-1-2018-G-6/gamid/issues/8), [#9](https://github.com/Desenho-1-2018-G-6/gamid/issues/9) e [#19](https://github.com/Desenho-1-2018-G-6/gamid/issues/19) |- |- |
 | RQ2 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) | _Must Have_| 3,24 | [0](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-0) | [#5](https://github.com/Desenho-1-2018-G-6/gamid/issues/5), [#10](https://github.com/Desenho-1-2018-G-6/gamid/issues/10) e [#11](https://github.com/Desenho-1-2018-G-6/gamid/issues/11)| - | - |
@@ -73,7 +78,7 @@ Uma matriz de rastreabilidade pode ser tão complexa quanto se queira. Muitas in
 | RQ12 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao) | _Should Have_| 2,15 | [2](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2) | [#24](https://github.com/Desenho-1-2018-G-6/gamid/issues/24) | - | - |
 | RQ13 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao) | _Must Have_| 1,55 | [2](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2) | [#25](https://github.com/Desenho-1-2018-G-6/gamid/issues/25) | - | - |
 | RQ14 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao) | _Could Have_| 0,89 | [2](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2) | [#26](https://github.com/Desenho-1-2018-G-6/gamid/issues/26) | - | - |
-| RQ15 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao) | _Should Have_| 1,88 | [2](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2) | [#27](https://github.com/Desenho-1-2018-G-6/gamid/issues/27) | - | - |
+| RQ15 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao) | _Should Have_| 1,88 | - | [#27](https://github.com/Desenho-1-2018-G-6/gamid/issues/27) | - | - |
 | RQ16 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) & [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao) | _Should Have_| 2,67 | [1](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-1) | [#28](https://github.com/Desenho-1-2018-G-6/gamid/issues/28) | - | - |
 | RQ17 |   [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa), [Brainstorm](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Brainstorm) & [Introspecção](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Introspeccao) | _Must Have_| 2,93 | [1](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-1) | [#29](https://github.com/Desenho-1-2018-G-6/gamid/issues/29) | - | - |
 
