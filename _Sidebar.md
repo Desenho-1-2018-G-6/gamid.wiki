@@ -30,6 +30,12 @@
 * [Diagrama de Classes](https://github.com/Desenho-1-2018-G-6/gamid/wiki/diagrama-de-classes)
 * [Documento de Arquitetura](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Diagrama-de-Arquitetura)
 
+## Diagramas iStar
+
+* [Diagrama SD](https://user-images.githubusercontent.com/26308278/41532327-f339b986-72cc-11e8-9365-457a05dae33f.png)
+* [Diagrama SR - Desenvolvedor](https://user-images.githubusercontent.com/26308278/41532328-f3630c28-72cc-11e8-9e39-6d40ad7289fd.png)
+* [Diagrama SR - Gamid](https://user-images.githubusercontent.com/26308278/41532326-f2e93006-72cc-11e8-8cc8-9fb979d90cb2.png)
+
 ## NFR Framework
 
 * [NFR Framework com foco em Usabilidade](https://github.com/Desenho-1-2018-G-6/gamid/wiki/NFR-Framework)
