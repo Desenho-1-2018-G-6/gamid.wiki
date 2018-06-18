@@ -12,6 +12,8 @@
 
 >[2. Requisitos](#2-requisitos)
 
+>[3. Matriz de Rastreabilidade](#3-matriz-de-rastreabilidade)
+
 # 1. Introdução 
 
 Uma característica de sistemas nos quais requisitos são claramente ligados às suas fontes, bem como os artefatos criados durante o ciclo de vida de desenvolvimento do sistema. Lembrando que a criação desses artefatos é orientada à própria _baseline_ de requisitos.
@@ -50,3 +52,10 @@ Uma matriz de rastreabilidade pode ser tão complexa quanto se queira. Muitas in
 | RQ15 | O sistema deve fornecer a possibilidade de aplicar gravidade a um objeto |
 | RQ16 | O sistema deve fornecer a possibilidade de permitir a alteração de um controle existente |
 | RQ17 | O sistema deve fornecer capacidades incrementais à objetos criados | 
+
+# 3. Matriz de Rastreabilidade
+
+| ID | TÉCNICA DE ELICITAÇÃO | MoSCoW | First Thing First | Sprint | _Issue_| I* | NFR |
+|:---:|:----:|:----:|:-----:|:----:|:---:|:---:|:---:|
+| RQ1 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) |_Must Have_|5,07|[0](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-0)|[#8](https://github.com/Desenho-1-2018-G-6/gamid/issues/8), [#9](https://github.com/Desenho-1-2018-G-6/gamid/issues/9) e [#19](https://github.com/Desenho-1-2018-G-6/gamid/issues/19) |- |- |
+| RQ2 |  [Observação Participativa](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Observacao-Participativa) | _Must Have_| 3,24 | [0](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-0) | [#5](https://github.com/Desenho-1-2018-G-6/gamid/issues/5), [#10](https://github.com/Desenho-1-2018-G-6/gamid/issues/10) e [#11](https://github.com/Desenho-1-2018-G-6/gamid/issues/11)| - | - |
