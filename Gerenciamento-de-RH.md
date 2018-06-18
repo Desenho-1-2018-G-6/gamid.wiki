@@ -2,7 +2,22 @@
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 16/06/2018 | 1.0 | Estrutura básica do projeto | Lucas Malta |
 | 17/06/2018 | 1.1 | Adiciona contato de alguns membros | Guilherme Lacerda |
+| 18/06/2018 | 1.2 | Revisão e adição do sumário | Ateldy Brasil |
+***
 
+# Sumário
+
+>[1. Introdução](#1-introdução)
+
+>[2. Origem dos recursos humanos](#2-origem-dos-recursos-humanos)
+
+>[3. Responsabilidades e papéis](#3-responsabilidades-e-papéis)
+
+>[4. Treinamentos](#4-treinamentos)
+
+>[5. Princípios](#5-princípios)
+
+***
 
 # Plano de gerenciamento de recursos humanos
 
