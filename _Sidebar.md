@@ -57,3 +57,7 @@
 * [Sprint 2](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2)
     * [Planning](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2#1-planning)
     * [Retrospectiva](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Sprint-2#2-retrospectiva)
+
+## Encerramento
+
+* [Slides da apresentação](apresentacao.pdf)
