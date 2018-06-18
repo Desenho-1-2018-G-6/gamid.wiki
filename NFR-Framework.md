@@ -30,5 +30,10 @@ Basicamente, o NFR Framework trabalha com algumas principais abstrações:
 
 ## 2.1. Primeira versão
 
+![nfr - usabilidade 1](https://user-images.githubusercontent.com/26308278/41518304-f984c536-7297-11e8-85c6-2479feab55ca.jpg)
+[Visualizar melhor](https://user-images.githubusercontent.com/26308278/41518304-f984c536-7297-11e8-85c6-2479feab55ca.jpg)
+
+## 2.2. Segunda versão
+
 ![nfr - usabilidade](https://user-images.githubusercontent.com/26308278/41517161-32b152b0-728f-11e8-8dab-36ff172ca23d.jpg)
 [Visualizar melhor](https://user-images.githubusercontent.com/26308278/41517161-32b152b0-728f-11e8-8dab-36ff172ca23d.jpg)
