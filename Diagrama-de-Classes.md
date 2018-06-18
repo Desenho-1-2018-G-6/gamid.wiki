@@ -74,3 +74,10 @@
 [Visualizar diagrama em detalhes](https://i.imgur.com/NeOJ9IW.jpg)
 
 ---
+## Versão 5
+
+![diagrama-de-classes-5](https://i.imgur.com/979pTME.jpg)
+
+
+
+[Visualizar diagrama em detalhes](https://i.imgur.com/979pTME.jpg)
