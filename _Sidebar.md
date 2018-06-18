@@ -30,6 +30,10 @@
 * [Diagrama de Classes](https://github.com/Desenho-1-2018-G-6/gamid/wiki/diagrama-de-classes)
 * [Documento de Arquitetura](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Diagrama-de-Arquitetura)
 
+## NFR Framework
+
+* [NFR Framework com foco em Usabilidade](https://github.com/Desenho-1-2018-G-6/gamid/wiki/NFR-Framework)
+
 ## Matriz de Rastreabilidade
 
 * [Documento de Rastreabilidade](https://github.com/Desenho-1-2018-G-6/gamid/wiki/Rastreabilidade) 
