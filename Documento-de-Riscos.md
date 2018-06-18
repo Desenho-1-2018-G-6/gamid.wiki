@@ -1,7 +1,34 @@
 |    Data    | Versão |                                         Modificação                                        |                Autor                |
 |:----------:|:------:|:----------------------------------------------------------------------------------------:|:-----------------------------------:|
 | 16/06/2018 | 1.0 | Escrevendo plano de Gerência dos riscos | Thalisson Barreto de Melo Silva |
+| 18/06/2018 | 1.1 | Revisão e adição do sumário | Ateldy Brasil |
+***
 
+# Sumário
+
+>[1. Introdução](#1-introdução)
+
+>[2. Metodologia](#2-metodologia)
+
+>[3. Papéis e responsabilidades](#3-papéis-e-responsabilidades)
+
+>[4. Prazos](#4-prazos)
+
+>[5. Categoria dos riscos](#5-categoria-dos-riscos)
+
+>[6. Identificação dos riscos](#6-identificação-dos-riscos)
+
+>[7. Registro dos Riscos](#7-registro-dos-riscos)
+
+>[8. Probabilidade e impacto dos riscos](#8-probabilidade-e-impacto-dos-riscos)
+
+>[9. Matriz de probabilidade e impacto](#9-matriz-de-probabilidade-e-impacto)
+
+>[10. Planejamento de respostas aos riscos](#10-planejamento-de-respostas-aos-riscos)
+
+>[11. Controle dos riscos](#11-controle-dos-riscos)
+
+***
 
 # 1. Introdução
 
